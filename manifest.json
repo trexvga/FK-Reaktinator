@@ -1,0 +1,24 @@
+﻿{
+    "version":  "1.2.0",
+    "manifest_version":  3,
+    "content_scripts":  [
+                            {
+                                "run_at":  "document_start",
+                                "all_frames":  true,
+                                "matches":  [
+                                                "*://*.youtube.com/*"
+                                            ],
+                                "js":  [
+                                           "content.js"
+                                       ]
+                            }
+                        ],
+    "description":  "Deshabilita y elimina forzosamente el overlay \u0027Reaktinator\u0027 de Opera GX en YouTube detectando su Shadow DOM.",
+    "icons":  {
+                  "16":  "icon16.png",
+                  "128":  "icon128.png",
+                  "48":  "icon48.png"
+              },
+    "name":  "FK Reaktinator",
+    "author":  "Comunidad"
+}
